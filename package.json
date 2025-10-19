@@ -1,0 +1,26 @@
+{
+  "name": "bank-system",
+  "version": "1.0.0",
+   "type": "module",
+   "main": "server.js",
+  "scripts": {
+    "app": "nodemon app.js",
+    "server": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "inquirer": "^12.10.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.19.1",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
